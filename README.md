@@ -38,3 +38,10 @@ Hapus duplikat → imputasi median → `log(1+x)` → standarisasi → Logistic 
 ## Sumber data
 Ramana, B. & Venkateswarlu, N. (2022). *ILPD (Indian Liver Patient Dataset)*.
 UCI Machine Learning Repository. https://doi.org/10.24432/C5D02C
+
+## Troubleshooting
+- **App error saat deploy:** buka app → *Manage app* (pojok kanan bawah) → lihat *Logs*. Pastikan struktur repo persis seperti di atas
+  (`app.py` dan `train.py` sejajar, ada folder `data/` berisi `ILPD.csv`, dan `requirements.txt` di root repo).
+- **Versi Python:** di *Advanced settings* pilih Python 3.11 atau 3.12.
+- **Jalankan lokal:** `streamlit run app.py` (path file sudah absolut, aman dari folder mana pun).
+- Jika file model hilang atau versi scikit-learn berbeda, app melatih ulang otomatis dari `data/ILPD.csv`.
